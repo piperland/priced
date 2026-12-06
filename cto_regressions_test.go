@@ -79,6 +79,9 @@ func TestCTORegressionsQuantitySeparation(t *testing.T) {
 		{"1 250 000 Ft / night", "1250000", "Ft", "1 250 000 Ft"},
 		{"1 299,50 zł", "1299.50", "zł", "1 299,50 zł"},
 		{"1,235€99", "1235.99", "€", "1,235€99"},
+		{"enter or leave the EU with €10 000 in cash", "10000", "€", "€10 000"},
+		{"annual allowance of €10 000 a year", "10000", "€", "€10 000"},
+		{"compensation up to € 1 300 in total", "1300", "€", "€ 1 300"},
 	}
 	for _, tc := range tests {
 		ps, err := Extract(tc.input)

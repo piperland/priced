@@ -813,6 +813,14 @@ func isFollowedByMeasurementUnit(text string, end int) bool {
 	return isUnit
 }
 
+// proseCollidingUnits lists short measurement abbreviations that also appear as
+// high-frequency prose words (e.g., "€10 000 in cash", "€10 000 a year").
+// These are never treated as trailing measurement units when deciding whether
+// to keep a space-grouped 3-digit price group intact.
+var proseCollidingUnits = map[string]struct{}{
+	"a": {}, "in": {}, "us": {}, "em": {}, "mi": {}, "ma": {}, "v": {}, "s": {}, "l": {},
+}
+
 func isFollowedByQuantityOrUnit(text string, end int) bool {
 	word, ok := nextWordToken(text, end)
 	if !ok {
@@ -820,6 +828,9 @@ func isFollowedByQuantityOrUnit(text string, end int) bool {
 	}
 	if _, isQty := quantityWords[word]; isQty {
 		return true
+	}
+	if _, collides := proseCollidingUnits[word]; collides {
+		return false
 	}
 	_, isUnit := measurementUnits[word]
 	return isUnit
