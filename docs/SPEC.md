@@ -44,3 +44,16 @@ Single script per numeric token (mixed-script tokens are rejected):
 ## 6. Source-Span Contract
 
 All spans (`[Start, End)`, `AmountSpan`, `CurrencySpan`) are zero-based half-open UTF-8 byte offsets into the original input string: `0 <= Start <= End <= len(text)`, never splitting a UTF-8 code point, with `text[Start:End] == Raw`.
+
+## 7. Space-Grouping and Quantity-Separation Limitations
+
+When scanning unstructured text without an explicit `GroupingSeparator`, Priced treats an ASCII space followed by exactly three same-script digits as a thousands grouping separator (supporting formats such as `€10 000`, `10 000 EUR`, and `1 299,50 zł`) unless a trailing guard triggers:
+
+- Trailing `%` / `％`, another currency token when already currency-prefixed, or a word in the curated quantity/measurement lexicons (excluding short unit abbreviations that collide with common prose words such as `in`, `a`, and `us`) prevents merging the 3-digit group.
+- Euro infix notation (`35 € 99`) applies the same trailing `%` and quantity/unit guards before absorbing two trailing digits as cents.
+
+These guards are **best-effort lexical heuristics**, not a universal semantic boundary detector:
+
+- Domain-specific, rare, or non-English quantity nouns outside the built-in lexicons (e.g., `$10 123 widgets`), unseparated tabular columns, or bare adjacent 3-digit numbers with no trailing cue can still be merged as space-grouped thousands.
+- Conversely, if a space-grouped price is immediately followed by a word that happens to be in the quantity/unit lexicon, the scanner may stop before the trailing 3-digit group unless a decimal fraction follows (e.g., `1 234,56`).
+- Callers ingesting structured columns or fixed-format catalogs should isolate price fields prior to parsing or enforce `GroupingSeparator` and `StrictFormatting`.

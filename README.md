@@ -9,7 +9,7 @@ Priced is a focused, zero-dependency pure-Go library built for e-commerce pipeli
 - **Exact decimal representation (`Amount`)**: No internal `float32` or `float64` arithmetic; preserves original fractional scale (e.g. `12.50` retains scale 2) and arbitrary precision within configurable resource bounds.
 - **Explicit ambiguity handling**: Never silently guesses `1,234` as `1234` or `$100` as `USD`. Numeric ambiguity exposes all plausible exact `Interpretation`s; currency symbol ambiguity preserves the raw token and lists candidate ISO 4217 codes.
 - **International formatting**: Western (`1,234,567.89`), European (`1.234.567,89`), Indian (`12,34,567.89`), space/NBSP/NNBSP (`1 299,50`, `1\u00a0234,56`, `1\u202f234,56`), Swiss apostrophe (`1'234.56`, `1’234.56`), Arabic (`١٬٢٣٤٫٥٦`), Persian (`۱۲۳۴٫۵۶`), Devanagari (`१,२५,०००.५०`), Bengali (`১,২৫,০০০.৫০`), and full-width (`１２３４．５６`).
-- **Multiple-price extraction**: Extracts all monetary expressions in deterministic order without merging unrelated numbers, percentages, quantities, dates, versions, or product IDs.
+- **Multiple-price extraction**: Extracts monetary expressions in deterministic order with heuristics designed to avoid merging common quantities, percentages, dates, versions, and product IDs.
 - **Exact UTF-8 byte source spans**: `text[p.Start:p.End] == p.Raw` holds across multibyte currency symbols, Unicode digits, emoji, and RTL text.
 - **Bounded & concurrent-safe**: Zero global mutable state, deterministic single-pass scanner, configurable resource limits (`MaxInputBytes`, `MaxCandidates`, `MaxResults`, `MaxDigits`, `MaxScale`), and `CGO_ENABLED=0` compatibility.
 
@@ -125,6 +125,8 @@ echo 'Was $99.99, now $79.99' | go run ./cmd/priced -extract -json
 ## Known Limitations & Non-Goals
 
 Priced extracts monetary values from text. It does **not** perform monetary arithmetic, currency conversion, exchange-rate lookup, payment validation, merchant authentication, HTML parsing, or OCR verification. Text-word currency names (such as `"dollars"` or `"euros"`), non-ISO cryptocurrency tickers, and semantic price roles (`"was"` vs `"now"`) are intentionally out of scope for `v0.1.0`.
+
+**Space grouping and adjacent quantities**: Priced supports international space-grouped amounts (such as `1 299,50 zł` and `€10 000`) and applies lexical heuristics to avoid absorbing common trailing quantities, percentages, and measurement units (such as `$10 123 items` or `35 € 99%`). Because these guards rely on curated lexicons and local syntactic context rather than semantic natural-language understanding, they cannot guarantee universal protection against ambiguous surrounding text—for example, an unrecognized or domain-specific non-English quantity noun after a 3-digit integer (e.g., `$10 123 widgets`) or unseparated tabular columns can still be interpreted as a space-grouped integer. Callers processing structured tables or fixed-locale feeds should split fields before parsing or configure explicit `GroupingSeparator` / `StrictFormatting` options.
 
 ## Security Considerations
 
