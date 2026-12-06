@@ -84,8 +84,3 @@ func isInlineSpace(r rune) bool {
 		return false
 	}
 }
-
-// isRangeDash reports whether r is a dash commonly used in price ranges (e.g. "€10–€20").
-func isRangeDash(r rune) bool {
-	return r == '-' || r == '\u2013' || r == '\u2014' || r == '\u2212' || r == '~'
-}

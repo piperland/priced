@@ -117,6 +117,7 @@ var currencySymbolTable = []currencySymbolDef{
 	{token: "Zł", codes: []string{"PLN"}, needLeftB: true, needRightB: true},
 	{token: "ZŁ", codes: []string{"PLN"}, needLeftB: true, needRightB: true},
 	{token: "Kč", codes: []string{"CZK"}, needLeftB: true, needRightB: true},
+	{token: "TL", codes: []string{"TRY"}, needLeftB: true, needRightB: true},
 	{token: "Rp", codes: []string{"IDR"}, needLeftB: true, needRightB: true},
 	{token: "Rp.", codes: []string{"IDR"}, needLeftB: true, needRightB: true},
 	{token: "RM", codes: []string{"MYR"}, needLeftB: true, needRightB: true},
