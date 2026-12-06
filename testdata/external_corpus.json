@@ -1,0 +1,1437 @@
+[
+  {
+    "id": "EXT-001",
+    "category": "multi",
+    "source": "GOV.UK /bringing-goods-into-uk-personal-use",
+    "source_url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain",
+    "license": "Open Government Licence v3.0",
+    "input": "You can bring in other goods worth up to £390 (or up to £270 if you arrive by private plane or boat).",
+    "want_amounts": [
+      "390",
+      "270"
+    ],
+    "want_currency_codes": [
+      "",
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-002",
+    "category": "ambiguous",
+    "source": "GOV.UK /bringing-goods-into-uk-personal-use",
+    "source_url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain",
+    "license": "Open Government Licence v3.0",
+    "input": "If the total value is less than £1,000",
+    "want_interpretations": [
+      "1000",
+      "1.000"
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-003",
+    "category": "single",
+    "source": "GOV.UK /bringing-goods-into-uk-personal-use",
+    "source_url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain",
+    "license": "Open Government Licence v3.0",
+    "input": "If the total value of all the items you declare is over £1,000, you can claim a zero rate of customs duty if you can prove each item was grown or made in the EU.",
+    "locale": "en-GB",
+    "want_amounts": [
+      "1000"
+    ],
+    "want_currency_codes": [
+      "GBP"
+    ]
+  },
+  {
+    "id": "EXT-004",
+    "category": "ambiguous",
+    "source": "GOV.UK /bringing-goods-into-uk-personal-use",
+    "source_url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain",
+    "license": "Open Government Licence v3.0",
+    "input": "their registered exporter number (if the total value of all the items you declare is over £5,500)",
+    "want_interpretations": [
+      "5500",
+      "5.500"
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-005",
+    "category": "single",
+    "source": "GOV.UK /bringing-goods-into-uk-personal-use",
+    "source_url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain",
+    "license": "Open Government Licence v3.0",
+    "input": "you’re taking in goods worth more than £390 and you have not paid VAT on them in Great Britain",
+    "want_amounts": [
+      "390"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-006",
+    "category": "single",
+    "source": "GOV.UK /driving-licence-fees",
+    "source_url": "https://www.gov.uk/driving-licence-fees",
+    "license": "Open Government Licence v3.0",
+    "input": "Free - £17 to use a different photo from your provisional",
+    "want_amounts": [
+      "17"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-007",
+    "category": "single",
+    "source": "GOV.UK /driving-licence-fees",
+    "source_url": "https://www.gov.uk/driving-licence-fees",
+    "license": "Open Government Licence v3.0",
+    "input": "This costs £20. You must replace your licence if it’s been lost, stolen, defaced or destroyed.",
+    "want_amounts": [
+      "20"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-008",
+    "category": "single",
+    "source": "GOV.UK /driving-licence-fees",
+    "source_url": "https://www.gov.uk/driving-licence-fees",
+    "license": "Open Government Licence v3.0",
+    "input": "You can also renew your expired licence at a Post Office, it costs £21.50.",
+    "want_amounts": [
+      "21.50"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-009",
+    "category": "single",
+    "source": "GOV.UK /driving-licence-fees",
+    "source_url": "https://www.gov.uk/driving-licence-fees",
+    "license": "Open Government Licence v3.0",
+    "input": "You can also change a photo at the same time. It costs £17.",
+    "want_amounts": [
+      "17"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-010",
+    "category": "single",
+    "source": "GOV.UK /goods-sent-from-abroad/tax-and-duty",
+    "source_url": "https://www.gov.uk/goods-sent-from-abroad/tax-and-duty",
+    "license": "Open Government Licence v3.0",
+    "input": "VAT is not charged on goods that are gifts worth £39 or less.",
+    "want_amounts": [
+      "39"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-011",
+    "category": "single",
+    "source": "GOV.UK /goods-sent-from-abroad/tax-and-duty",
+    "source_url": "https://www.gov.uk/goods-sent-from-abroad/tax-and-duty",
+    "license": "Open Government Licence v3.0",
+    "input": "Goods worth £135 or less in total",
+    "want_amounts": [
+      "135"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-012",
+    "category": "single",
+    "source": "GOV.UK /goods-sent-from-abroad/tax-and-duty",
+    "source_url": "https://www.gov.uk/goods-sent-from-abroad/tax-and-duty",
+    "license": "Open Government Licence v3.0",
+    "input": "Non-excise goods worth £135 or less",
+    "want_amounts": [
+      "135"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-013",
+    "category": "ambiguous",
+    "source": "GOV.UK /foreign-travel-advice/japan/money",
+    "source_url": "https://www.gov.uk/foreign-travel-advice/japan/money",
+    "license": "Open Government Licence v3.0",
+    "input": "If you import whale meat to the UK, you can get a fine of up to £5,000 and a prison sentence.",
+    "want_interpretations": [
+      "5000",
+      "5.000"
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-014",
+    "category": "single",
+    "source": "GOV.UK /passport-fees",
+    "source_url": "https://www.gov.uk/passport-fees",
+    "license": "Open Government Licence v3.0",
+    "input": "It usually costs an extra £5 if you want your documents sent back by secure delivery.",
+    "want_amounts": [
+      "5"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-015",
+    "category": "single",
+    "source": "GOV.UK /standard-visitor/apply-standard-visitor-visa",
+    "source_url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+    "license": "Open Government Licence v3.0",
+    "input": "A Standard Visitor visa costs £135 for up to 6 months. The earliest you can apply is 3 months before you travel.",
+    "want_amounts": [
+      "135"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-016",
+    "category": "single",
+    "source": "GOV.UK /standard-visitor/apply-standard-visitor-visa",
+    "source_url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+    "license": "Open Government Licence v3.0",
+    "input": "If transiting is your only reason for coming to the UK, you can apply for a Visitor in Transit visa instead for £74.50.",
+    "want_amounts": [
+      "74.50"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-017",
+    "category": "single",
+    "source": "GOV.UK /standard-visitor/apply-standard-visitor-visa",
+    "source_url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+    "license": "Open Government Licence v3.0",
+    "input": "apply for a Standard Visitor visa before you travel to the UK that lasts for up to 12 months and costs £234",
+    "want_amounts": [
+      "234"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-018",
+    "category": "ambiguous",
+    "source": "GOV.UK /standard-visitor/apply-standard-visitor-visa",
+    "source_url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+    "license": "Open Government Licence v3.0",
+    "input": "visit for up to 6 months and apply to stay longer when you’re in the UK for a fee of £1,172 (you can stay up to 12 months in total)",
+    "want_interpretations": [
+      "1172",
+      "1.172"
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-019",
+    "category": "single",
+    "source": "GOV.UK /standard-visitor/apply-standard-visitor-visa",
+    "source_url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+    "license": "Open Government Licence v3.0",
+    "input": "You must apply to extend your stay and pay the £1,172 fee regardless of your nationality.",
+    "locale": "en-GB",
+    "want_amounts": [
+      "1172"
+    ],
+    "want_currency_codes": [
+      "GBP"
+    ]
+  },
+  {
+    "id": "EXT-020",
+    "category": "single",
+    "source": "GOV.UK /pay-dartford-crossing-charge",
+    "source_url": "https://www.gov.uk/pay-dartford-crossing-charge",
+    "license": "Open Government Licence v3.0",
+    "input": "£25 a year to use the Dartford Crossing as many times as you want",
+    "want_amounts": [
+      "25"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-021",
+    "category": "single",
+    "source": "GOV.UK /pay-dartford-crossing-charge",
+    "source_url": "https://www.gov.uk/pay-dartford-crossing-charge",
+    "license": "Open Government Licence v3.0",
+    "input": "£12.50 a year for 50 crossings",
+    "want_amounts": [
+      "12.50"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-022",
+    "category": "single",
+    "source": "GOV.UK /pay-dartford-crossing-charge",
+    "source_url": "https://www.gov.uk/pay-dartford-crossing-charge",
+    "license": "Open Government Licence v3.0",
+    "input": "£6.25 for 25 additional crossings",
+    "want_amounts": [
+      "6.25"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-023",
+    "category": "multi",
+    "source": "GOV.UK /pay-dartford-crossing-charge",
+    "source_url": "https://www.gov.uk/pay-dartford-crossing-charge",
+    "license": "Open Government Licence v3.0",
+    "input": "£12.50 to upgrade to the £25 plan and get unlimited crossings",
+    "want_amounts": [
+      "12.50",
+      "25"
+    ],
+    "want_currency_codes": [
+      "",
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-024",
+    "category": "single",
+    "source": "GOV.UK /pay-dartford-crossing-charge",
+    "source_url": "https://www.gov.uk/pay-dartford-crossing-charge",
+    "license": "Open Government Licence v3.0",
+    "input": "You can get a £70 fine if you do not pay the Dart Charge.",
+    "want_amounts": [
+      "70"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-025",
+    "category": "single",
+    "source": "GOV.UK /pay-dartford-crossing-charge",
+    "source_url": "https://www.gov.uk/pay-dartford-crossing-charge",
+    "license": "Open Government Licence v3.0",
+    "input": "reduced to £35 if you pay within 14 days",
+    "want_amounts": [
+      "35"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-026",
+    "category": "multi",
+    "source": "GOV.UK /get-a-passport-urgently",
+    "source_url": "https://www.gov.uk/get-a-passport-urgently",
+    "license": "Open Government Licence v3.0",
+    "input": "It costs £239.50 (or £253.50 for a 54-page frequent traveller passport).",
+    "want_amounts": [
+      "239.50",
+      "253.50"
+    ],
+    "want_currency_codes": [
+      "",
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-027",
+    "category": "multi",
+    "source": "GOV.UK /get-a-passport-urgently",
+    "source_url": "https://www.gov.uk/get-a-passport-urgently",
+    "license": "Open Government Licence v3.0",
+    "input": "£192 for an adult passport (or £206 for a 54-page frequent traveller passport)",
+    "want_amounts": [
+      "192",
+      "206"
+    ],
+    "want_currency_codes": [
+      "",
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-028",
+    "category": "multi",
+    "source": "GOV.UK /get-a-passport-urgently",
+    "source_url": "https://www.gov.uk/get-a-passport-urgently",
+    "license": "Open Government Licence v3.0",
+    "input": "£156.50 for a child passport (or £170.50 for a 54-page frequent traveller passport)",
+    "want_amounts": [
+      "156.50",
+      "170.50"
+    ],
+    "want_currency_codes": [
+      "",
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-029",
+    "category": "single",
+    "source": "GOV.UK /get-a-passport-urgently",
+    "source_url": "https://www.gov.uk/get-a-passport-urgently",
+    "license": "Open Government Licence v3.0",
+    "input": "You’ll be charged a £34.50 admin fee if your appointment is less than 48 hours away.",
+    "want_amounts": [
+      "34.50"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-030",
+    "category": "multi",
+    "source": "GOV.UK /vehicle-tax-rate-tables",
+    "source_url": "https://www.gov.uk/vehicle-tax-rate-tables",
+    "license": "Open Government Licence v3.0",
+    "input": "Vehicles with a list price of more than £40,000 (petrol/diesel) or £50,000 (electric)",
+    "locale": "en-GB",
+    "want_amounts": [
+      "40000",
+      "50000"
+    ],
+    "want_currency_codes": [
+      "GBP",
+      "GBP"
+    ]
+  },
+  {
+    "id": "EXT-031",
+    "category": "single",
+    "source": "GOV.UK /vehicle-tax-rate-tables",
+    "source_url": "https://www.gov.uk/vehicle-tax-rate-tables",
+    "license": "Open Government Licence v3.0",
+    "input": "You have to pay an extra £440 a year if you have any of the following:",
+    "want_amounts": [
+      "440"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-032",
+    "category": "ambiguous",
+    "source": "GOV.UK /vehicle-tax-rate-tables",
+    "source_url": "https://www.gov.uk/vehicle-tax-rate-tables",
+    "license": "Open Government Licence v3.0",
+    "input": "an electric car or motorhome with a list price of more than £50,000",
+    "want_interpretations": [
+      "50000",
+      "50.000"
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-033",
+    "category": "single",
+    "source": "US Department of State /passports/how-apply/fees",
+    "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/fees.html",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "If you cannot get evidence, you may need to pay $150 for a file search.",
+    "want_amounts": [
+      "150"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-034",
+    "category": "single",
+    "source": "US Department of State /passports/how-apply/fees",
+    "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/fees.html",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "Request a refund if you paid the $60 and did not get expedited service.",
+    "want_amounts": [
+      "60"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-035",
+    "category": "single",
+    "source": "US Department of State /passports/how-apply/fees",
+    "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/fees.html",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "Processing: For expedited service, add $60 to your application fee.",
+    "want_amounts": [
+      "60"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-036",
+    "category": "single",
+    "source": "US Department of State /passports/how-apply/fees",
+    "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/fees.html",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "Returning your new passport: If you want your new passport in 1-3 days after we mail it, add $26.87 to your application fee.",
+    "want_amounts": [
+      "26.87"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-037",
+    "category": "single",
+    "source": "US Department of State /passports/how-apply/fees",
+    "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/fees.html",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "To pay the $35 execution fee, find an acceptance facility to learn what payment methods they accept.",
+    "want_amounts": [
+      "35"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-038",
+    "category": "single",
+    "source": "US Department of State /passports/how-apply/fees",
+    "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/fees.html",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "Learn how to request a refund for your $60 expedited passport fee",
+    "want_amounts": [
+      "60"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-039",
+    "category": "negative",
+    "source": "US Bureau of Labor Statistics CPI Summary",
+    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "8:30 a.m. (ET) Tuesday, November 10, 2026 USDL-26-1685"
+  },
+  {
+    "id": "EXT-040",
+    "category": "negative",
+    "source": "US Bureau of Labor Statistics CPI Summary",
+    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "Technical information: (202) 691-7000 * cpi_info@bls.gov * www.bls.gov/cpi"
+  },
+  {
+    "id": "EXT-041",
+    "category": "negative",
+    "source": "US Bureau of Labor Statistics CPI Summary",
+    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "Media contact: (202) 691-5902 * PressOffice@bls.gov"
+  },
+  {
+    "id": "EXT-042",
+    "category": "negative",
+    "source": "US Bureau of Labor Statistics CPI Summary",
+    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "CONSUMER PRICE INDEX - OCTOBER 2026"
+  },
+  {
+    "id": "EXT-043",
+    "category": "negative",
+    "source": "US Bureau of Labor Statistics CPI Summary",
+    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "The Consumer Price Index for All Urban Consumers (CPI-U) increased 0.4 percent on a seasonally adjusted basis in October"
+  },
+  {
+    "id": "EXT-044",
+    "category": "negative",
+    "source": "US Bureau of Labor Statistics CPI Summary",
+    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "after rising 0.6 percent in September, the U.S. Bureau of Labor Statistics reported today."
+  },
+  {
+    "id": "EXT-045",
+    "category": "negative",
+    "source": "US Bureau of Labor Statistics CPI Summary",
+    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "The index for shelter rose 0.3 percent in October, accounting for over thirty percent of the monthly all items increase."
+  },
+  {
+    "id": "EXT-046",
+    "category": "negative",
+    "source": "US Bureau of Labor Statistics CPI Summary",
+    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "The index for energy increased 0.7 percent over the month following a 5.2-percent increase"
+  },
+  {
+    "id": "EXT-047",
+    "category": "negative",
+    "source": "US Bureau of Labor Statistics CPI Summary",
+    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "input": "The index for all items less food and energy rose 0.3 percent in October, as it did in September and August."
+  },
+  {
+    "id": "EXT-048",
+    "category": "single",
+    "source": "European Union Your Europe /carrying-cash/index_en.htm",
+    "source_url": "https://europa.eu/youreurope/citizens/travel/carry/carrying-cash/index_en.htm",
+    "license": "CC BY 4.0 (European Union)",
+    "input": "If you plan to enter or leave the EU with €10 000 in cash (or its equivalent in other currencies)",
+    "want_amounts": [
+      "10000"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-049",
+    "category": "single",
+    "source": "European Union Your Europe /carrying-cash/index_en.htm",
+    "source_url": "https://europa.eu/youreurope/citizens/travel/carry/carrying-cash/index_en.htm",
+    "license": "CC BY 4.0 (European Union)",
+    "input": "activity even if the amount is below the threshold of €10 000.",
+    "want_amounts": [
+      "10000"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-050",
+    "category": "single",
+    "source": "European Union Your Europe /carrying-cash/index_de.htm",
+    "source_url": "https://europa.eu/youreurope/citizens/travel/carry/carrying-cash/index_de.htm",
+    "license": "CC BY 4.0 (European Union)",
+    "input": "Wenn Sie planen, bei Ihrer Einreise in die EU oder Ihrer Ausreise aus der EU 10 000 EUR (oder den Gegenwert einer anderen Währung) in bar mitzuführen",
+    "want_amounts": [
+      "10000"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-051",
+    "category": "single",
+    "source": "European Union Your Europe /carrying-cash/index_de.htm",
+    "source_url": "https://europa.eu/youreurope/citizens/travel/carry/carrying-cash/index_de.htm",
+    "license": "CC BY 4.0 (European Union)",
+    "input": "im Wert von 10 000 EUR oder mehr",
+    "want_amounts": [
+      "10000"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-052",
+    "category": "single",
+    "source": "European Union Your Europe /passenger-rights/air/index_en.htm",
+    "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+    "license": "CC BY 4.0 (European Union)",
+    "input": "If your checked-in luggage is lost, damaged or delayed, the airline is liable and you're entitled to compensation up to an amount of approximately € 1 300.",
+    "want_amounts": [
+      "1300"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-053",
+    "category": "single",
+    "source": "European Union Your Europe /passenger-rights/air/index_en.htm",
+    "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+    "license": "CC BY 4.0 (European Union)",
+    "input": "request a higher compensation limit (in excess of € 1 300) from the airline",
+    "want_amounts": [
+      "1300"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-054",
+    "category": "single",
+    "source": "European Union Your Europe /passenger-rights/air/index_de.htm",
+    "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_de.htm",
+    "license": "CC BY 4.0 (European Union)",
+    "input": "eine höhere Haftungsgrenze (über 1300 EUR) vereinbaren.",
+    "want_amounts": [
+      "1300"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-055",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "EUR 5,95",
+    "want_amounts": [
+      "5.95"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-056",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "EUR 1.234.567,89",
+    "want_amounts": [
+      "1234567.89"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-057",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "EUR 1.111.234.567,89",
+    "want_amounts": [
+      "1111234567.89"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-058",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "$1.05 CAD",
+    "want_amounts": [
+      "1.05"
+    ],
+    "want_currency_codes": [
+      "CAD"
+    ]
+  },
+  {
+    "id": "EXT-059",
+    "category": "conflict",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "$1.05 DKK"
+  },
+  {
+    "id": "EXT-060",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "EUR 9.99",
+    "want_amounts": [
+      "9.99"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-061",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "9.99 EUR",
+    "want_amounts": [
+      "9.99"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-062",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "kr9.99",
+    "want_amounts": [
+      "9.99"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-063",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "€5.95",
+    "want_amounts": [
+      "5.95"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-064",
+    "category": "negative",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "R5.95",
+    "notes": "Bare single-letter R is intentionally excluded in v0.1.0 to avoid SKU/revision false positives; must abstain rather than strip R."
+  },
+  {
+    "id": "EXT-065",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": " €5.95 ",
+    "want_amounts": [
+      "5.95"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-066",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "£9.99",
+    "want_amounts": [
+      "9.99"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-067",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "5.95",
+    "want_amounts": [
+      "5.95"
+    ],
+    "want_currency_codes": [
+      ""
+    ]
+  },
+  {
+    "id": "EXT-068",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "$5.95",
+    "want_amounts": [
+      "5.95"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-069",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "$ 5.95",
+    "want_amounts": [
+      "5.95"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-070",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "$5.95 ea.",
+    "want_amounts": [
+      "5.95"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-071",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "$5.95, each",
+    "want_amounts": [
+      "5.95"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-072",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "1,234,567.89",
+    "want_amounts": [
+      "1234567.89"
+    ],
+    "want_currency_codes": [
+      ""
+    ]
+  },
+  {
+    "id": "EXT-073",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "1,111,234,567.89",
+    "want_amounts": [
+      "1111234567.89"
+    ],
+    "want_currency_codes": [
+      ""
+    ]
+  },
+  {
+    "id": "EXT-074",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "kr.123,45",
+    "want_amounts": [
+      "123.45"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-075",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "kr.123.45",
+    "want_amounts": [
+      "123.45"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-076",
+    "category": "multi",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "$5.95 - $10.95",
+    "want_amounts": [
+      "5.95",
+      "10.95"
+    ],
+    "want_currency_codes": [
+      "",
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-077",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "$-5.95",
+    "want_amounts": [
+      "-5.95"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-078",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "-$5.95",
+    "want_amounts": [
+      "-5.95"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-079",
+    "category": "malformed",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "123.34,56'89 EUR"
+  },
+  {
+    "id": "EXT-080",
+    "category": "negative",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "19.12.89"
+  },
+  {
+    "id": "EXT-081",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "34,56 EUR",
+    "want_amounts": [
+      "34.56"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-082",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "34.56 USD",
+    "want_amounts": [
+      "34.56"
+    ],
+    "want_currency_codes": [
+      "USD"
+    ]
+  },
+  {
+    "id": "EXT-083",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "6.53 EUR",
+    "want_amounts": [
+      "6.53"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-084",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "6,53 USD",
+    "want_amounts": [
+      "6.53"
+    ],
+    "want_currency_codes": [
+      "USD"
+    ]
+  },
+  {
+    "id": "EXT-085",
+    "category": "ambiguous",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "6,534",
+    "want_interpretations": [
+      "6534",
+      "6.534"
+    ]
+  },
+  {
+    "id": "EXT-086",
+    "category": "ambiguous",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "6.534",
+    "want_interpretations": [
+      "6.534",
+      "6534"
+    ]
+  },
+  {
+    "id": "EXT-087",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "1.234.567",
+    "want_amounts": [
+      "1234567"
+    ],
+    "want_currency_codes": [
+      ""
+    ]
+  },
+  {
+    "id": "EXT-088",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "1,234,567",
+    "want_amounts": [
+      "1234567"
+    ],
+    "want_currency_codes": [
+      ""
+    ]
+  },
+  {
+    "id": "EXT-089",
+    "category": "malformed",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "12,34,56 EUR"
+  },
+  {
+    "id": "EXT-090",
+    "category": "malformed",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "12.34.56 USD"
+  },
+  {
+    "id": "EXT-091",
+    "category": "ambiguous",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "€10,000",
+    "want_interpretations": [
+      "10000",
+      "10.000"
+    ]
+  },
+  {
+    "id": "EXT-092",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "€10,00",
+    "want_amounts": [
+      "10.00"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-093",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "€10.00",
+    "want_amounts": [
+      "10.00"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-094",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "EUR 10,000.00",
+    "want_amounts": [
+      "10000.00"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-095",
+    "category": "ambiguous",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "£10,000",
+    "want_interpretations": [
+      "10000",
+      "10.000"
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-096",
+    "category": "ambiguous",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "£10.000",
+    "want_interpretations": [
+      "10.000",
+      "10000"
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-097",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "£10,00",
+    "want_amounts": [
+      "10.00"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-098",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "£10.00",
+    "want_amounts": [
+      "10.00"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-099",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "£4.50",
+    "want_amounts": [
+      "4.50"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-100",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "€6",
+    "want_amounts": [
+      "6"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-101",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "$5",
+    "want_amounts": [
+      "5"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-102",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "$10",
+    "want_amounts": [
+      "10"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-103",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "\n $5.95 \n",
+    "want_amounts": [
+      "5.95"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "EXT-104",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "€10,000",
+    "locale": "de-DE",
+    "want_amounts": [
+      "10.000"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "EXT-105",
+    "category": "single",
+    "source": "RubyMoney/monetize spec/monetize_spec.rb",
+    "source_url": "https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb",
+    "license": "MIT (RubyMoney/monetize@4a655271d873901f98f216b70e1da1e827a20c7c)",
+    "input": "£10.000",
+    "locale": "de-DE",
+    "want_amounts": [
+      "10000"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  }
+]
