@@ -1,0 +1,548 @@
+[
+  {
+    "id": "HO-001",
+    "category": "single",
+    "input": "Weekend cabin rental: CHF 1'480.00 (2 nights)",
+    "want_amounts": [
+      "1480.00"
+    ],
+    "want_currency_codes": [
+      "CHF"
+    ]
+  },
+  {
+    "id": "HO-002",
+    "category": "single",
+    "input": "Espresso grinder — €289,90 inkl. MwSt.",
+    "want_amounts": [
+      "289.90"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "HO-003",
+    "category": "single",
+    "input": "Mumbai flight fare: ₹6,499.00 non-stop",
+    "want_amounts": [
+      "6499.00"
+    ],
+    "want_currency_codes": [
+      "INR"
+    ]
+  },
+  {
+    "id": "HO-004",
+    "category": "single",
+    "input": "Property booking deposit ₹12,50,000.00",
+    "want_amounts": [
+      "1250000.00"
+    ],
+    "want_currency_codes": [
+      "INR"
+    ]
+  },
+  {
+    "id": "HO-005",
+    "category": "single",
+    "input": "Laptop stand 1 249,50 zł dostawa gratis",
+    "want_amounts": [
+      "1249.50"
+    ],
+    "want_currency_codes": [
+      "PLN"
+    ]
+  },
+  {
+    "id": "HO-006",
+    "category": "single",
+    "input": "Billets de train: 1 095,00 € aller-retour",
+    "want_amounts": [
+      "1095.00"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "HO-007",
+    "category": "single",
+    "input": "Credit memo (USD 415.25) applied",
+    "accounting_parens": true,
+    "want_amounts": [
+      "-415.25"
+    ],
+    "want_currency_codes": [
+      "USD"
+    ]
+  },
+  {
+    "id": "HO-008",
+    "category": "single",
+    "input": "Refund issued: −€38,40 to original card",
+    "want_amounts": [
+      "-38.40"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "HO-009",
+    "category": "single",
+    "input": "Adjustment -$75.00 CAD on invoice",
+    "want_amounts": [
+      "-75.00"
+    ],
+    "want_currency_codes": [
+      "CAD"
+    ]
+  },
+  {
+    "id": "HO-010",
+    "category": "single",
+    "input": "Tokyo hotel night JP¥18,500",
+    "locale": "ja-JP",
+    "want_amounts": [
+      "18500"
+    ],
+    "want_currency_codes": [
+      "JPY"
+    ]
+  },
+  {
+    "id": "HO-011",
+    "category": "single",
+    "input": "Shanghai dinner bill CN¥328.50",
+    "want_amounts": [
+      "328.50"
+    ],
+    "want_currency_codes": [
+      "CNY"
+    ]
+  },
+  {
+    "id": "HO-012",
+    "category": "single",
+    "input": "São Paulo coffee bag R$ 64,90",
+    "want_amounts": [
+      "64.90"
+    ],
+    "want_currency_codes": [
+      "BRL"
+    ]
+  },
+  {
+    "id": "HO-013",
+    "category": "single",
+    "input": "Riyadh order total ر.س ٢٬٤٥٠٫٧٥",
+    "want_amounts": [
+      "2450.75"
+    ],
+    "want_currency_codes": [
+      "SAR"
+    ]
+  },
+  {
+    "id": "HO-014",
+    "category": "single",
+    "input": "Dubai delivery fee د.إ 45.00",
+    "want_amounts": [
+      "45.00"
+    ],
+    "want_currency_codes": [
+      "AED"
+    ]
+  },
+  {
+    "id": "HO-015",
+    "category": "single",
+    "input": "Prague tram pass 550,00 Kč",
+    "want_amounts": [
+      "550.00"
+    ],
+    "want_currency_codes": [
+      "CZK"
+    ]
+  },
+  {
+    "id": "HO-016",
+    "category": "single",
+    "input": "Istanbul ferry ticket 85,50 TL",
+    "want_amounts": [
+      "85.50"
+    ],
+    "want_currency_codes": [
+      "TRY"
+    ]
+  },
+  {
+    "id": "HO-017",
+    "category": "single",
+    "input": "Seoul ramen bowl ₩12,500",
+    "locale": "ko-KR",
+    "want_amounts": [
+      "12500"
+    ],
+    "want_currency_codes": [
+      "KRW"
+    ]
+  },
+  {
+    "id": "HO-018",
+    "category": "single",
+    "input": "Bangkok street food ฿145.50",
+    "want_amounts": [
+      "145.50"
+    ],
+    "want_currency_codes": [
+      "THB"
+    ]
+  },
+  {
+    "id": "HO-019",
+    "category": "single",
+    "input": "Singapore museum entry S$28.00",
+    "want_amounts": [
+      "28.00"
+    ],
+    "want_currency_codes": [
+      "SGD"
+    ]
+  },
+  {
+    "id": "HO-020",
+    "category": "single",
+    "input": "Sydney ferry pass AU$14.80",
+    "want_amounts": [
+      "14.80"
+    ],
+    "want_currency_codes": [
+      "AUD"
+    ]
+  },
+  {
+    "id": "HO-021",
+    "category": "single",
+    "input": "Tel Aviv bakery loaf ₪24.50",
+    "want_amounts": [
+      "24.50"
+    ],
+    "want_currency_codes": [
+      "ILS"
+    ]
+  },
+  {
+    "id": "HO-022",
+    "category": "single",
+    "input": "Kyiv bookshop order 495,00 грн.",
+    "want_amounts": [
+      "495.00"
+    ],
+    "want_currency_codes": [
+      "UAH"
+    ]
+  },
+  {
+    "id": "HO-023",
+    "category": "single",
+    "input": "Full-width catalog US$１９８．５０",
+    "want_amounts": [
+      "198.50"
+    ],
+    "want_currency_codes": [
+      "USD"
+    ]
+  },
+  {
+    "id": "HO-024",
+    "category": "single",
+    "input": "Devanagari invoice ₹१,५०,०००.२५",
+    "want_amounts": [
+      "150000.25"
+    ],
+    "want_currency_codes": [
+      "INR"
+    ]
+  },
+  {
+    "id": "HO-025",
+    "category": "single",
+    "input": "Bengali receipt ৳২,৪৫,০০০.৫০",
+    "want_amounts": [
+      "245000.50"
+    ],
+    "want_currency_codes": [
+      "BDT"
+    ]
+  },
+  {
+    "id": "HO-026",
+    "category": "single",
+    "input": "Euro infix retail tag 1,499€95",
+    "want_amounts": [
+      "1499.95"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "HO-027",
+    "category": "single",
+    "input": "High-precision commodity USD 12345678901234567890.123456789",
+    "want_amounts": [
+      "12345678901234567890.123456789"
+    ],
+    "want_currency_codes": [
+      "USD"
+    ]
+  },
+  {
+    "id": "HO-028",
+    "category": "single",
+    "input": "Micro-transaction $.75",
+    "currency_hint": "USD",
+    "want_amounts": [
+      "0.75"
+    ],
+    "want_currency_codes": [
+      "USD"
+    ]
+  },
+  {
+    "id": "HO-029",
+    "category": "single",
+    "input": "4599.95",
+    "want_amounts": [
+      "4599.95"
+    ],
+    "want_currency_codes": [
+      ""
+    ]
+  },
+  {
+    "id": "HO-030",
+    "category": "single",
+    "input": "2 450,75",
+    "want_amounts": [
+      "2450.75"
+    ],
+    "want_currency_codes": [
+      ""
+    ]
+  },
+  {
+    "id": "HO-031",
+    "category": "multi",
+    "input": "Clearance: was €249,00, now €179,00 (save 28%!)",
+    "want_amounts": [
+      "249.00",
+      "179.00"
+    ],
+    "want_currency_codes": [
+      "EUR",
+      "EUR"
+    ]
+  },
+  {
+    "id": "HO-032",
+    "category": "multi",
+    "input": "Rooms from £95.00–£185.00 per night",
+    "locale": "en-GB",
+    "want_amounts": [
+      "95.00",
+      "185.00"
+    ],
+    "want_currency_codes": [
+      "GBP",
+      "GBP"
+    ]
+  },
+  {
+    "id": "HO-033",
+    "category": "multi",
+    "input": "Order #88412: Subtotal $142.50, Shipping $12.00, Tax $11.40, Total $165.90",
+    "locale": "en-US",
+    "want_amounts": [
+      "142.50",
+      "12.00",
+      "11.40",
+      "165.90"
+    ],
+    "want_currency_codes": [
+      "USD",
+      "USD",
+      "USD",
+      "USD"
+    ]
+  },
+  {
+    "id": "HO-034",
+    "category": "multi",
+    "input": "Compare plans: USD 19.00/mo vs EUR 17.50/mo vs GBP 15.00/mo",
+    "want_amounts": [
+      "19.00",
+      "17.50",
+      "15.00"
+    ],
+    "want_currency_codes": [
+      "USD",
+      "EUR",
+      "GBP"
+    ]
+  },
+  {
+    "id": "HO-035",
+    "category": "multi",
+    "input": "Lunch tasting menu: 65 € 95 €",
+    "want_amounts": [
+      "65",
+      "95"
+    ],
+    "want_currency_codes": [
+      "EUR",
+      "EUR"
+    ]
+  },
+  {
+    "id": "HO-036",
+    "category": "multi",
+    "input": "2 tickets for ₹1,200.00 + convenience fee ₹99.50",
+    "want_amounts": [
+      "1200.00",
+      "99.50"
+    ],
+    "want_currency_codes": [
+      "INR",
+      "INR"
+    ]
+  },
+  {
+    "id": "HO-037",
+    "category": "multi",
+    "input": "Invoice 2026-12-06: Net CHF 3'200.00, Discount -CHF 200.00, Due CHF 3'000.00",
+    "want_amounts": [
+      "3200.00",
+      "-200.00",
+      "3000.00"
+    ],
+    "want_currency_codes": [
+      "CHF",
+      "CHF",
+      "CHF"
+    ]
+  },
+  {
+    "id": "HO-038",
+    "category": "multi",
+    "input": "5 833,00 € -5% 6 140,00 € Tasse incl. IVA 4%",
+    "want_amounts": [
+      "5833.00",
+      "6140.00"
+    ],
+    "want_currency_codes": [
+      "EUR",
+      "EUR"
+    ]
+  },
+  {
+    "id": "HO-039",
+    "category": "ambiguous",
+    "input": "Bid: $1,234",
+    "want_numeric_ambiguous": true
+  },
+  {
+    "id": "HO-040",
+    "category": "ambiguous",
+    "input": "Estimate €2.500",
+    "want_numeric_ambiguous": true
+  },
+  {
+    "id": "HO-041",
+    "category": "ambiguous",
+    "input": "¥12,500",
+    "want_numeric_ambiguous": true
+  },
+  {
+    "id": "HO-042",
+    "category": "ambiguous",
+    "input": "Fee: $49.99",
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "HO-043",
+    "category": "ambiguous",
+    "input": "Ticket: £35.50",
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "HO-044",
+    "category": "ambiguous",
+    "input": "Book: 199,00 kr",
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "HO-045",
+    "category": "ambiguous",
+    "input": "Fare: Rs. 850.00",
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "HO-046",
+    "category": "ambiguous",
+    "input": "Snacks: ¥450",
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "HO-047",
+    "category": "negative",
+    "input": "Published 2026-12-06 at 18:45:00 UTC"
+  },
+  {
+    "id": "HO-048",
+    "category": "negative",
+    "input": "Firmware v3.14.2 running on 10.0.0.1"
+  },
+  {
+    "id": "HO-049",
+    "category": "negative",
+    "input": "Flash sale: 40% OFF everything!"
+  },
+  {
+    "id": "HO-050",
+    "category": "negative",
+    "input": "Customer support: +44 20 7946 0958"
+  },
+  {
+    "id": "HO-051",
+    "category": "negative",
+    "input": "Net weight 1,500 g / volume 750 ml / memory 16 GB"
+  },
+  {
+    "id": "HO-052",
+    "category": "negative",
+    "input": "Visit https://store.example.org/p/9921?price=$49.99"
+  },
+  {
+    "id": "HO-053",
+    "category": "negative",
+    "input": "Model SKU-440291 serial 9988776655"
+  },
+  {
+    "id": "HO-054",
+    "category": "negative",
+    "input": "Scientific constant 6.022e23 mol^-1"
+  },
+  {
+    "id": "HO-055",
+    "category": "negative",
+    "input": "CALL 500 or COUNTRY 200 or try 14 days"
+  },
+  {
+    "id": "HO-056",
+    "category": "negative",
+    "input": "Coordinates 13.0827, 80.2707"
+  }
+]
