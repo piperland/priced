@@ -1,0 +1,113 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test (${{ matrix.os }}, Go ${{ matrix.go }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        go: ["1.26", "1.27"]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Go
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: ${{ matrix.go }}
+
+      - name: Verify formatting and module integrity
+        shell: bash
+        run: |
+          test -z "$(gofmt -l .)"
+          go mod verify
+          go vet ./...
+
+      - name: Run unit, qualification, property, and example tests
+        shell: bash
+        run: go test -v -shuffle=on -cover ./...
+
+      - name: Run race detector (Linux & macOS)
+        if: runner.os != 'Windows'
+        shell: bash
+        run: go test -race -shuffle=on ./...
+
+      - name: Pure-Go build check (CGO_ENABLED=0)
+        shell: bash
+        run: CGO_ENABLED=0 go build ./...
+
+  static-analysis-and-fuzz:
+    name: Static Analysis, Fuzz Smoke, Cross-Compile & Consumer
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Go
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: "1.27"
+
+      - name: Staticcheck
+        run: |
+          go install honnef.co/go/tools/cmd/staticcheck@2026.1
+          staticcheck ./...
+
+      - name: Bounded fuzz smoke tests
+        run: |
+          go test -run=^$ -fuzz=^FuzzParse$ -fuzztime=5s .
+          go test -run=^$ -fuzz=^FuzzExtract$ -fuzztime=5s .
+          go test -run=^$ -fuzz=^FuzzParseAmount$ -fuzztime=5s .
+
+      - name: Cross-compile CLI across platforms
+        run: |
+          for target in linux/amd64 linux/arm64 linux/386 windows/amd64 windows/arm64 darwin/amd64 darwin/arm64 js/wasm; do
+            GOOS="${target%/*}"
+            GOARCH="${target#*/}"
+            CGO_ENABLED=0 GOOS="$GOOS" GOARCH="$GOARCH" go build -o /dev/null ./cmd/priced
+          done
+
+      - name: External clean consumer integration test
+        run: |
+          CONSUMER_DIR="$(mktemp -d)"
+          REPO_DIR="$PWD"
+          cd "$CONSUMER_DIR"
+          go mod init example.com/pricedconsumer
+          go mod edit -replace "github.com/piperland/priced=$REPO_DIR"
+          cat << 'EOF' > main.go
+          package main
+
+          import (
+          	"fmt"
+          	"os"
+
+          	"github.com/piperland/priced"
+          )
+
+          func main() {
+          	p, err := priced.Parse("Only €1.299,99")
+          	if err != nil || p.Amount.String() != "1299.99" || p.CurrencyCode != "EUR" {
+          		fmt.Fprintf(os.Stderr, "unexpected Parse result: %+v, %v\n", p, err)
+          		os.Exit(1)
+          	}
+          	ps, err := priced.Extract("Was $99.99, now $79.99")
+          	if err != nil || len(ps) != 2 {
+          		fmt.Fprintf(os.Stderr, "unexpected Extract result: %+v, %v\n", ps, err)
+          		os.Exit(1)
+          	}
+          	fmt.Println("consumer OK")
+          }
+          EOF
+          go mod tidy
+          CGO_ENABLED=0 go run .
