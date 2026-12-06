@@ -31,7 +31,31 @@ All 105 entries in `testdata/external_corpus.json` were retrieved on `2026-12-06
 
 4. **`RubyMoney/monetize`** (51 entries: `EXT-055`–`EXT-105`)
    - Source: `spec/monetize_spec.rb` pinned at commit `4a655271d873901f98f216b70e1da1e827a20c7c` (`https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/spec/monetize_spec.rb`).
-   - License: MIT License.
+   - License: MIT License (`https://github.com/RubyMoney/monetize/blob/4a655271d873901f98f216b70e1da1e827a20c7c/LICENSE`). The original copyright and permission notice is preserved verbatim below:
+
+```text
+MIT License
+
+Copyright (c) 2025 Shane Emmons
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
 
 ## Checksums (SHA-256)
 
