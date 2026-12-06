@@ -79,7 +79,7 @@ func matchCurrencyAt(text string, pos int, maxLen int) (currencyMatch, bool) {
 	bestEnd := -1
 
 	limit := len(text)
-	if maxLen > 0 && pos+maxLen < limit {
+	if maxLen > 0 && maxLen < limit-pos {
 		limit = pos + maxLen
 	}
 
@@ -186,31 +186,56 @@ func LookupCurrencySymbol(token string) ([]string, bool) {
 
 // resolveCurrencyWithContext resolves a matched currency token using optional
 // currency hint and locale currency context without ever silently guessing.
+func currenciesCompatible(a, b []string) bool {
+	for _, ca := range a {
+		if slices.Contains(b, ca) {
+			return true
+		}
+	}
+	return false
+}
+
 func resolveCurrencyWithContext(
 	def *currencySymbolDef,
 	hintCode string,
+	hintCandidates []string,
 	localeCurrency string,
-) (code string, ambiguous bool, candidates []string) {
+) (code string, ambiguous bool, candidates []string, err error) {
 	if def == nil {
 		if hintCode != "" {
-			return hintCode, false, []string{hintCode}
+			return hintCode, false, []string{hintCode}, nil
 		}
-		return "", false, nil
+		return "", false, nil, nil
+	}
+
+	// If a caller supplied CurrencyHint, verify it does not contradict the
+	// explicit currency observed in the source text.
+	if hintCode != "" {
+		if !slices.Contains(def.codes, hintCode) {
+			return "", false, nil, &OptionError{
+				Option: "CurrencyHint",
+				Reason: "currency hint conflicts with explicit currency in input",
+				Err:    ErrConflictingOptions,
+			}
+		}
+		return hintCode, false, []string{hintCode}, nil
+	}
+	if len(hintCandidates) > 0 && !currenciesCompatible(def.codes, hintCandidates) {
+		return "", false, nil, &OptionError{
+			Option: "CurrencyHint",
+			Reason: "currency hint conflicts with explicit currency in input",
+			Err:    ErrConflictingOptions,
+		}
 	}
 
 	if len(def.codes) == 1 {
-		return def.codes[0], false, slices.Clone(def.codes)
-	}
-
-	// Ambiguous symbol: check if hintCode is one of the valid candidates.
-	if hintCode != "" && slices.Contains(def.codes, hintCode) {
-		return hintCode, false, []string{hintCode}
+		return def.codes[0], false, slices.Clone(def.codes), nil
 	}
 
 	// Check if locale region currency is one of the valid candidates.
 	if localeCurrency != "" && slices.Contains(def.codes, localeCurrency) {
-		return localeCurrency, false, []string{localeCurrency}
+		return localeCurrency, false, []string{localeCurrency}, nil
 	}
 
-	return "", true, slices.Clone(def.codes)
+	return "", true, slices.Clone(def.codes), nil
 }

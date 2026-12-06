@@ -18,7 +18,12 @@ var (
 	// interpretations are plausible for the extracted amount.
 	ErrAmbiguousAmount = errors.New("priced: ambiguous numeric format")
 
-	// ErrConflictingOptions indicates that caller-supplied options contradict one another.
+	// ErrConflictingCurrency indicates that contradictory currency markers
+	// appear adjacent to the same monetary amount (for example, "$100 EUR" or "EUR $100").
+	ErrConflictingCurrency = errors.New("priced: conflicting currency markers")
+
+	// ErrConflictingOptions indicates that caller-supplied options contradict one another
+	// or contradict explicit currency evidence in the input.
 	ErrConflictingOptions = errors.New("priced: conflicting options")
 
 	// ErrMalformedNumber indicates that a numeric expression could not be parsed

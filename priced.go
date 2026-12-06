@@ -8,6 +8,7 @@
 package priced
 
 import (
+	"slices"
 	"strings"
 	"unicode/utf8"
 )
@@ -17,6 +18,11 @@ import (
 // If no monetary expression is found, Parse returns ErrNoPrice.
 // If more than one monetary expression is found, Parse returns ErrMultiplePrices;
 // callers expecting multiple prices should use Extract or ExtractWithOptions.
+// If a monetary expression has contradictory adjacent currency markers (such as
+// "$100 EUR" or "EUR $100"), Parse returns ErrConflictingCurrency.
+// If a monetary expression has a malformed numeric format (such as "$1,,234" or
+// "$1.2.3"), Parse returns ErrMalformedNumber rather than silently truncating
+// or ignoring it.
 // If the single extracted price has an ambiguous numeric format (for example,
 // "$1,234" without locale or separator hints), Parse returns the partially
 // populated Price (with NumericAmbiguous == true and Interpretations populated)
@@ -39,6 +45,15 @@ func ParseWithOptions(text string, opts Options) (Price, error) {
 	res, err := scanText(text, ro)
 	if err != nil {
 		return Price{}, err
+	}
+
+	// Never silently claim a uniquely valid single price when a conflicting-currency
+	// or malformed monetary candidate was encountered in the same input.
+	if res.hasConflictingCurrency {
+		return Price{}, ErrConflictingCurrency
+	}
+	if res.hasMalformedMonetary {
+		return Price{}, ErrMalformedNumber
 	}
 
 	// If no currency-anchored price was found and currencyless was not already enabled,
@@ -91,7 +106,7 @@ func ExtractWithOptions(text string, opts Options) ([]Price, error) {
 }
 
 // ExtractDetailed extracts all monetary expressions in text along with bounded
-// non-sensitive diagnostics about candidate evaluation and ambiguities.
+// non-sensitive diagnostics about candidate evaluation, conflicts, and ambiguities.
 func ExtractDetailed(text string, opts Options) (ExtractResult, error) {
 	ro, err := resolveOptions(opts)
 	if err != nil {
@@ -101,7 +116,6 @@ func ExtractDetailed(text string, opts Options) (ExtractResult, error) {
 }
 
 func parseStandaloneNumeric(text string, ro resolvedOptions) (Price, bool, error) {
-	// Trim leading and trailing whitespace while preserving exact byte offsets.
 	start := 0
 	for start < len(text) {
 		r, w := utf8.DecodeRuneInString(text[start:])
@@ -152,7 +166,6 @@ func parseStandaloneNumeric(text string, ro resolvedOptions) (Price, bool, error
 		return Price{}, false, nil
 	}
 
-	// Optional leading sign.
 	if !acctParen {
 		r, w := utf8.DecodeRuneInString(text[pos:limitEnd])
 		if isMinusRune(r) {
@@ -167,7 +180,7 @@ func parseStandaloneNumeric(text string, ro resolvedOptions) (Price, bool, error
 		return Price{}, false, nil
 	}
 
-	numEnd, ok := scanNumberToken(text[:limitEnd], pos, ro.limits.MaxDigits)
+	numEnd, ok := scanNumberToken(text[:limitEnd], pos, ro.limits.MaxDigits, false, ro.limits.MaxCurrencyLen)
 	if !ok || numEnd != limitEnd {
 		return Price{}, false, nil
 	}
@@ -180,16 +193,18 @@ func parseStandaloneNumeric(text string, ro resolvedOptions) (Price, bool, error
 		return Price{}, false, nil
 	}
 
-	var curRaw, curCode string
-	var curAmbig bool
+	// Never populate observed Currency with a hint absent from source.
+	var curCode string
+	var curAmbig, curHinted bool
 	var curCands []string
 	if ro.hintCode != "" {
 		curCode = ro.hintCode
+		curHinted = true
 		curCands = []string{ro.hintCode}
-	} else if ro.hintRaw != "" {
-		curRaw = ro.hintRaw
+	} else if len(ro.hintCandidates) > 0 {
+		curHinted = true
 		curAmbig = len(ro.hintCandidates) > 1
-		curCands = append([]string(nil), ro.hintCandidates...)
+		curCands = slices.Clone(ro.hintCandidates)
 	}
 
 	isNeg := signNeg
@@ -200,9 +215,10 @@ func parseStandaloneNumeric(text string, ro resolvedOptions) (Price, bool, error
 	p := Price{
 		Amount:              pn.amount,
 		AmountText:          text[pos:numEnd],
-		Currency:            curRaw,
+		Currency:            "",
 		CurrencyCode:        curCode,
 		CurrencyAmbiguous:   curAmbig,
+		CurrencyFromHint:    curHinted,
 		CandidateCurrencies: curCands,
 		NumericAmbiguous:    pn.ambiguous,
 		Interpretations:     pn.interpretations,

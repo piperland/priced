@@ -31,15 +31,20 @@ type Interpretation struct {
 // When NumericAmbiguous is true, Amount is unset (Amount.IsSet() == false) and
 // Interpretations contains all plausible exact readings.
 //
-// When CurrencyAmbiguous is true, Currency holds the recognized raw symbol (for
-// example, "$", "¥", "£"), CurrencyCode is "", and CandidateCurrencies lists the
-// sorted ISO 4217 codes associated with that symbol.
+// Currency holds ONLY the raw currency token actually observed in the original
+// input string (matching text[CurrencySpan.Start:CurrencySpan.End]). When
+// currency metadata was supplied via Options.CurrencyHint for a currencyless
+// input, Currency remains "", CurrencySpan is zero, and CurrencyFromHint is true.
+//
+// When CurrencyAmbiguous is true, CurrencyCode is "" and CandidateCurrencies
+// lists the sorted ISO 4217 codes associated with the observed or hinted symbol.
 type Price struct {
 	Amount              Amount           `json:"amount"`
 	AmountText          string           `json:"amount_text"`
 	Currency            string           `json:"currency,omitempty"`
 	CurrencyCode        string           `json:"currency_code,omitempty"`
 	CurrencyAmbiguous   bool             `json:"currency_ambiguous"`
+	CurrencyFromHint    bool             `json:"currency_from_hint,omitempty"`
 	CandidateCurrencies []string         `json:"candidate_currencies,omitempty"`
 	NumericAmbiguous    bool             `json:"numeric_ambiguous"`
 	Interpretations     []Interpretation `json:"interpretations,omitempty"`
@@ -71,4 +76,7 @@ type Diagnostic struct {
 type ExtractResult struct {
 	Prices      []Price      `json:"prices"`
 	Diagnostics []Diagnostic `json:"diagnostics,omitempty"`
+
+	hasMalformedMonetary   bool
+	hasConflictingCurrency bool
 }

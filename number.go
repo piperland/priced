@@ -190,6 +190,9 @@ func interpretNumber(raw string, neg bool, cfg numberConfig) (parsedNumber, erro
 					return parsedNumber{}, ErrMalformedNumber
 				}
 			}
+			if cfg.grpSep != sepNone && cfg.grpSep != grpKind {
+				return parsedNumber{}, ErrMalformedNumber
+			}
 			if !isValidWesternGroups(intGroups) {
 				return parsedNumber{}, ErrMalformedNumber
 			}
@@ -208,9 +211,7 @@ func interpretNumber(raw string, neg bool, cfg numberConfig) (parsedNumber, erro
 			}
 		}
 		if cfg.grpSep != sepNone && cfg.grpSep != grpKind {
-			if cfg.strict {
-				return parsedNumber{}, ErrMalformedNumber
-			}
+			return parsedNumber{}, ErrMalformedNumber
 		}
 		if !isValidWesternGroups(groups) {
 			return parsedNumber{}, ErrMalformedNumber
@@ -239,6 +240,9 @@ func interpretNumber(raw string, neg bool, cfg numberConfig) (parsedNumber, erro
 			if s.kind != grpKind {
 				return parsedNumber{}, ErrMalformedNumber
 			}
+		}
+		if cfg.grpSep != sepNone && cfg.grpSep != grpKind {
+			return parsedNumber{}, ErrMalformedNumber
 		}
 		intGroups := groups[:len(groups)-1]
 		if !isValidWesternGroups(intGroups) {

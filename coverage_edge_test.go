@@ -71,7 +71,7 @@ func TestOptionsEdgeCasesAndStandalone(t *testing.T) {
 	}
 
 	// StrictFormatting with mismatched space/apostrophe grouping
-	if _, err := ParseWithOptions("CHF 1 250", Options{Locale: "de-CH", StrictFormatting: true}); !errors.Is(err, ErrNoPrice) {
+	if _, err := ParseWithOptions("CHF 1 250", Options{Locale: "de-CH", StrictFormatting: true}); !errors.Is(err, ErrMalformedNumber) {
 		t.Errorf("StrictFormatting expected ErrNoPrice on space grouping with de-CH, got %v", err)
 	}
 
@@ -81,7 +81,7 @@ func TestOptionsEdgeCasesAndStandalone(t *testing.T) {
 		t.Errorf("standalone accounting parens got %+v, %v", p, err)
 	}
 	p, err = ParseWithOptions(" -42.50 ", Options{CurrencyHint: "$"})
-	if err != nil || p.Amount.String() != "-42.50" || !p.CurrencyAmbiguous || p.Currency != "$" {
+	if err != nil || p.Amount.String() != "-42.50" || !p.CurrencyAmbiguous || p.Currency != "" || !p.CurrencyFromHint {
 		t.Errorf("standalone negative with $ hint got %+v, %v", p, err)
 	}
 	p, err = ParseWithOptions(" +18.25 ", Options{})
