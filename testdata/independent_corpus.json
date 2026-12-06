@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "IND-001",
+    "category": "single",
+    "input": "Sony WH-1000XM5 Wireless Headphones — $348.00 (Free 2-day shipping)",
+    "want_amounts": [
+      "348.00"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "IND-002",
+    "category": "single",
+    "input": "Boulangerie Poilâne miche au levain: 11,40 € TTC",
+    "want_amounts": [
+      "11.40"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "IND-003",
+    "category": "single",
+    "input": "Deutsche Bahn ICE Sparpreis Berlin–München ab 29,90 €",
+    "want_amounts": [
+      "29.90"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "IND-004",
+    "category": "single",
+    "input": "SBB Halbtax Jahresabo: CHF 190.00 pro Jahr",
+    "want_amounts": [
+      "190.00"
+    ],
+    "want_currency_codes": [
+      "CHF"
+    ]
+  },
+  {
+    "id": "IND-005",
+    "category": "single",
+    "input": "Zürich Mietwohnung 3.5 Zimmer: CHF 2'850.00 / Monat",
+    "want_amounts": [
+      "2850.00"
+    ],
+    "want_currency_codes": [
+      "CHF"
+    ]
+  },
+  {
+    "id": "IND-006",
+    "category": "single",
+    "input": "Flipkart Deal of the Day: ₹14,999.00 (No Cost EMI available)",
+    "want_amounts": [
+      "14999.00"
+    ],
+    "want_currency_codes": [
+      "INR"
+    ]
+  },
+  {
+    "id": "IND-007",
+    "category": "single",
+    "input": "Chennai 2BHK Flat Booking Token: ₹2,50,000.00",
+    "want_amounts": [
+      "250000.00"
+    ],
+    "want_currency_codes": [
+      "INR"
+    ]
+  },
+  {
+    "id": "IND-008",
+    "category": "single",
+    "input": "Allegro Smart! Rower miejski 1 499,99 zł z dostawą",
+    "want_amounts": [
+      "1499.99"
+    ],
+    "want_currency_codes": [
+      "PLN"
+    ]
+  },
+  {
+    "id": "IND-009",
+    "category": "single",
+    "input": "Mercado Livre Brasil: Cafeteira Expresso R$ 689,90 em 10x",
+    "want_amounts": [
+      "689.90"
+    ],
+    "want_currency_codes": [
+      "BRL"
+    ]
+  },
+  {
+    "id": "IND-010",
+    "category": "single",
+    "input": "Shinkansen Nozomi Reserved Seat Tokyo–Kyoto JP¥14,170",
+    "locale": "ja-JP",
+    "want_amounts": [
+      "14170"
+    ],
+    "want_currency_codes": [
+      "JPY"
+    ]
+  },
+  {
+    "id": "IND-011",
+    "category": "single",
+    "input": "Taobao Mechanical Keyboard CN¥459.00包邮",
+    "want_amounts": [
+      "459.00"
+    ],
+    "want_currency_codes": [
+      "CNY"
+    ]
+  },
+  {
+    "id": "IND-012",
+    "category": "single",
+    "input": "Coupang Rocket Delivery: ₩34,800 (무료배송)",
+    "locale": "ko-KR",
+    "want_amounts": [
+      "34800"
+    ],
+    "want_currency_codes": [
+      "KRW"
+    ]
+  },
+  {
+    "id": "IND-013",
+    "category": "single",
+    "input": "Saudia Domestic Fare RUH–JED ر.س ٤٢٥٫٥٠",
+    "want_amounts": [
+      "425.50"
+    ],
+    "want_currency_codes": [
+      "SAR"
+    ]
+  },
+  {
+    "id": "IND-014",
+    "category": "single",
+    "input": "Noon UAE Electronics Flash Deal د.إ 1,899.00",
+    "want_amounts": [
+      "1899.00"
+    ],
+    "want_currency_codes": [
+      "AED"
+    ]
+  },
+  {
+    "id": "IND-015",
+    "category": "single",
+    "input": "IKEA Sverige BILLY Bokhylla 699,00 kr",
+    "locale": "sv-SE",
+    "want_amounts": [
+      "699.00"
+    ],
+    "want_currency_codes": [
+      "SEK"
+    ]
+  },
+  {
+    "id": "IND-016",
+    "category": "single",
+    "input": "Finn.no Brukt Sykkel Oslo: 3 200,00 kr",
+    "locale": "nb-NO",
+    "want_amounts": [
+      "3200.00"
+    ],
+    "want_currency_codes": [
+      "NOK"
+    ]
+  },
+  {
+    "id": "IND-017",
+    "category": "single",
+    "input": "Alza.cz Herní monitor 27\": 6 490,00 Kč s DPH",
+    "want_amounts": [
+      "6490.00"
+    ],
+    "want_currency_codes": [
+      "CZK"
+    ]
+  },
+  {
+    "id": "IND-018",
+    "category": "single",
+    "input": "Trendyol Kışlık Mont 1.849,90 TL (Ücretsiz Kargo)",
+    "want_amounts": [
+      "1849.90"
+    ],
+    "want_currency_codes": [
+      "TRY"
+    ]
+  },
+  {
+    "id": "IND-019",
+    "category": "single",
+    "input": "Shopee Singapore USB-C Hub S$32.90",
+    "want_amounts": [
+      "32.90"
+    ],
+    "want_currency_codes": [
+      "SGD"
+    ]
+  },
+  {
+    "id": "IND-020",
+    "category": "single",
+    "input": "JB Hi-Fi Australia Nintendo Switch OLED AU$539.00",
+    "want_amounts": [
+      "539.00"
+    ],
+    "want_currency_codes": [
+      "AUD"
+    ]
+  },
+  {
+    "id": "IND-021",
+    "category": "single",
+    "input": "Indigo Canada Hardcover Edition CA$36.95",
+    "want_amounts": [
+      "36.95"
+    ],
+    "want_currency_codes": [
+      "CAD"
+    ]
+  },
+  {
+    "id": "IND-022",
+    "category": "single",
+    "input": "HKTVmall Imported Matcha Powder HK$128.00",
+    "want_amounts": [
+      "128.00"
+    ],
+    "want_currency_codes": [
+      "HKD"
+    ]
+  },
+  {
+    "id": "IND-023",
+    "category": "single",
+    "input": "Lazada Malaysia Running Shoes RM 219.90",
+    "want_amounts": [
+      "219.90"
+    ],
+    "want_currency_codes": [
+      "MYR"
+    ]
+  },
+  {
+    "id": "IND-024",
+    "category": "single",
+    "input": "Tokopedia Indonesia Powerbank 20000mAh Rp 245.000",
+    "locale": "id-ID",
+    "want_amounts": [
+      "245000"
+    ],
+    "want_currency_codes": [
+      "IDR"
+    ]
+  },
+  {
+    "id": "IND-025",
+    "category": "single",
+    "input": "GrabFood Bangkok Pad Thai Goong Sod ฿120.00",
+    "want_amounts": [
+      "120.00"
+    ],
+    "want_currency_codes": [
+      "THB"
+    ]
+  },
+  {
+    "id": "IND-026",
+    "category": "single",
+    "input": "Lazada Philippines Wireless Mouse ₱899.50",
+    "want_amounts": [
+      "899.50"
+    ],
+    "want_currency_codes": [
+      "PHP"
+    ]
+  },
+  {
+    "id": "IND-027",
+    "category": "single",
+    "input": "Rozetka Ukraine Espresso Beans 1kg 649,00 грн.",
+    "want_amounts": [
+      "649.00"
+    ],
+    "want_currency_codes": [
+      "UAH"
+    ]
+  },
+  {
+    "id": "IND-028",
+    "category": "single",
+    "input": "eMAG Romania SSD NVMe 1TB 349,99 lei",
+    "want_amounts": [
+      "349.99"
+    ],
+    "want_currency_codes": [
+      "RON"
+    ]
+  },
+  {
+    "id": "IND-029",
+    "category": "single",
+    "input": "Budapest Thermal Bath Entry 10 500 Ft",
+    "want_amounts": [
+      "10500"
+    ],
+    "want_currency_codes": [
+      "HUF"
+    ]
+  },
+  {
+    "id": "IND-030",
+    "category": "single",
+    "input": "Fnac France Livre Broché 21€90 en magasin",
+    "want_amounts": [
+      "21.90"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "IND-031",
+    "category": "single",
+    "input": "OCR Receipt Scan: TOTAL   USD   48.75",
+    "want_amounts": [
+      "48.75"
+    ],
+    "want_currency_codes": [
+      "USD"
+    ]
+  },
+  {
+    "id": "IND-032",
+    "category": "single",
+    "input": "Credit Note #CN-9012: (GBP 125.40)",
+    "accounting_parens": true,
+    "want_amounts": [
+      "-125.40"
+    ],
+    "want_currency_codes": [
+      "GBP"
+    ]
+  },
+  {
+    "id": "IND-033",
+    "category": "single",
+    "input": "Chargeback reversal −€89,95 processed",
+    "want_amounts": [
+      "-89.95"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "IND-034",
+    "category": "single",
+    "input": "Devanagari temple donation receipt ₹५,००१.००",
+    "want_amounts": [
+      "5001.00"
+    ],
+    "want_currency_codes": [
+      "INR"
+    ]
+  },
+  {
+    "id": "IND-035",
+    "category": "single",
+    "input": "Dhaka book fair stall bill ৳১,৮৫০.০০",
+    "want_amounts": [
+      "1850.00"
+    ],
+    "want_currency_codes": [
+      "BDT"
+    ]
+  },
+  {
+    "id": "IND-036",
+    "category": "single",
+    "input": "Full-width Tokyo catalog US$２４９．９９",
+    "want_amounts": [
+      "249.99"
+    ],
+    "want_currency_codes": [
+      "USD"
+    ]
+  },
+  {
+    "id": "IND-037",
+    "category": "single",
+    "input": "Gas station pump rate $3.899/gal",
+    "locale": "en-US",
+    "want_amounts": [
+      "3.899"
+    ],
+    "want_currency_codes": [
+      "USD"
+    ]
+  },
+  {
+    "id": "IND-038",
+    "category": "single",
+    "input": "Wire transfer settlement USD 999999999999999999999.99",
+    "want_amounts": [
+      "999999999999999999999.99"
+    ],
+    "want_currency_codes": [
+      "USD"
+    ]
+  },
+  {
+    "id": "IND-039",
+    "category": "single",
+    "input": "Shipping included ($5.50) via USPS",
+    "want_amounts": [
+      "5.50"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "IND-040",
+    "category": "single",
+    "input": "Bahrain Dinar exact 3-decimal fare BHD 12.750",
+    "locale": "en-US",
+    "want_amounts": [
+      "12.750"
+    ],
+    "want_currency_codes": [
+      "BHD"
+    ]
+  },
+  {
+    "id": "IND-041",
+    "category": "single",
+    "input": "$10 123 items",
+    "want_amounts": [
+      "10"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "IND-042",
+    "category": "single",
+    "input": "€20 500 available",
+    "want_amounts": [
+      "20"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "IND-043",
+    "category": "single",
+    "input": "$50 100 units",
+    "want_amounts": [
+      "50"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "IND-044",
+    "category": "single",
+    "input": "35 € 99 items",
+    "want_amounts": [
+      "35"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "IND-045",
+    "category": "single",
+    "input": "35 € 99%",
+    "want_amounts": [
+      "35"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "IND-046",
+    "category": "single",
+    "input": "2 $50",
+    "want_amounts": [
+      "50"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "IND-047",
+    "category": "single",
+    "input": "Buy 3 packs for €14,97 (save 15%)",
+    "want_amounts": [
+      "14.97"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "IND-048",
+    "category": "single",
+    "input": "12x de R$ 44,00 sem juros",
+    "want_amounts": [
+      "44.00"
+    ],
+    "want_currency_codes": [
+      "BRL"
+    ]
+  },
+  {
+    "id": "IND-049",
+    "category": "single",
+    "input": "3 Ausgaben für nur 14,85 EUR",
+    "want_amounts": [
+      "14.85"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "IND-050",
+    "category": "single",
+    "input": "£19 240 reviews verified",
+    "want_amounts": [
+      "19"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "IND-051",
+    "category": "single",
+    "input": "USD 25 500 ml bottle",
+    "want_amounts": [
+      "25"
+    ],
+    "want_currency_codes": [
+      "USD"
+    ]
+  },
+  {
+    "id": "IND-052",
+    "category": "single",
+    "input": "₹99 100 pcs left in warehouse",
+    "want_amounts": [
+      "99"
+    ],
+    "want_currency_codes": [
+      "INR"
+    ]
+  },
+  {
+    "id": "IND-053",
+    "category": "single",
+    "input": "Price: $10.",
+    "want_amounts": [
+      "10"
+    ],
+    "want_currency_codes": [
+      ""
+    ],
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "IND-054",
+    "category": "single",
+    "input": "Net total €120,00; 250 units shipped on 2026-12-06.",
+    "want_amounts": [
+      "120.00"
+    ],
+    "want_currency_codes": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "IND-055",
+    "category": "single",
+    "input": "Room rate: 1 250 000 Ft / night",
+    "want_amounts": [
+      "1250000"
+    ],
+    "want_currency_codes": [
+      "HUF"
+    ]
+  },
+  {
+    "id": "IND-056",
+    "category": "multi",
+    "input": "Was $199.99, now $149.99 — save 25%!",
+    "want_amounts": [
+      "199.99",
+      "149.99"
+    ],
+    "want_currency_codes": [
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "IND-057",
+    "category": "multi",
+    "input": "Michelin tasting menu: €85–€145 (wine pairing €65)",
+    "want_amounts": [
+      "85",
+      "145",
+      "65"
+    ],
+    "want_currency_codes": [
+      "EUR",
+      "EUR",
+      "EUR"
+    ]
+  },
+  {
+    "id": "IND-058",
+    "category": "multi",
+    "input": "5 833,00 € -5% 6 140,00 € Tasse incl. IVA 4%",
+    "want_amounts": [
+      "5833.00",
+      "6140.00"
+    ],
+    "want_currency_codes": [
+      "EUR",
+      "EUR"
+    ]
+  },
+  {
+    "id": "IND-059",
+    "category": "multi",
+    "input": "99 € 79 €",
+    "want_amounts": [
+      "99",
+      "79"
+    ],
+    "want_currency_codes": [
+      "EUR",
+      "EUR"
+    ]
+  },
+  {
+    "id": "IND-060",
+    "category": "multi",
+    "input": "SaaS Pricing: Starter USD 29.00 | Pro USD 79.00 | Enterprise USD 299.00",
+    "want_amounts": [
+      "29.00",
+      "79.00",
+      "299.00"
+    ],
+    "want_currency_codes": [
+      "USD",
+      "USD",
+      "USD"
+    ]
+  },
+  {
+    "id": "IND-061",
+    "category": "multi",
+    "input": "Invoice #2026-88: Labor CHF 1'200.00, Parts CHF 340.50, Credit -CHF 50.00, Total CHF 1'490.50",
+    "want_amounts": [
+      "1200.00",
+      "340.50",
+      "-50.00",
+      "1490.50"
+    ],
+    "want_currency_codes": [
+      "CHF",
+      "CHF",
+      "CHF",
+      "CHF"
+    ]
+  },
+  {
+    "id": "IND-062",
+    "category": "multi",
+    "input": "Domestic ₹4,500.00 / International ₹28,750.00",
+    "want_amounts": [
+      "4500.00",
+      "28750.00"
+    ],
+    "want_currency_codes": [
+      "INR",
+      "INR"
+    ]
+  },
+  {
+    "id": "IND-063",
+    "category": "multi",
+    "input": "CSV Row: \"SKU-991\",\"US$49.95\",\"EU €45,95\",\"UK GBP 39.95\"",
+    "want_amounts": [
+      "49.95",
+      "45.95",
+      "39.95"
+    ],
+    "want_currency_codes": [
+      "USD",
+      "EUR",
+      "GBP"
+    ]
+  },
+  {
+    "id": "IND-064",
+    "category": "multi",
+    "input": "Deposit $500.00 CAD + Monthly Rent $2,200.00 CAD",
+    "want_amounts": [
+      "500.00",
+      "2200.00"
+    ],
+    "want_currency_codes": [
+      "CAD",
+      "CAD"
+    ]
+  },
+  {
+    "id": "IND-065",
+    "category": "multi",
+    "input": "Early bird 199,00 zł | Regular 299,00 zł | VIP 499,00 zł",
+    "want_amounts": [
+      "199.00",
+      "299.00",
+      "499.00"
+    ],
+    "want_currency_codes": [
+      "PLN",
+      "PLN",
+      "PLN"
+    ]
+  },
+  {
+    "id": "IND-066",
+    "category": "multi",
+    "input": "Shipping $0.00, Subtotal $64.25, Tax $5.14, Grand Total $69.39",
+    "locale": "en-US",
+    "want_amounts": [
+      "0.00",
+      "64.25",
+      "5.14",
+      "69.39"
+    ],
+    "want_currency_codes": [
+      "USD",
+      "USD",
+      "USD",
+      "USD"
+    ]
+  },
+  {
+    "id": "IND-067",
+    "category": "multi",
+    "input": "Baggage fees: Carry-on €0,00, Checked 23kg €35,00, Oversize €75,00",
+    "want_amounts": [
+      "0.00",
+      "35.00",
+      "75.00"
+    ],
+    "want_currency_codes": [
+      "EUR",
+      "EUR",
+      "EUR"
+    ]
+  },
+  {
+    "id": "IND-068",
+    "category": "multi",
+    "input": "Hotel Tokyo JP¥18,000 vs Osaka JP¥12,500",
+    "locale": "ja-JP",
+    "want_amounts": [
+      "18000",
+      "12500"
+    ],
+    "want_currency_codes": [
+      "JPY",
+      "JPY"
+    ]
+  },
+  {
+    "id": "IND-069",
+    "category": "multi",
+    "input": "Old price R$ 1.299,00 -> Promo R$ 999,00",
+    "locale": "pt-BR",
+    "want_amounts": [
+      "1299.00",
+      "999.00"
+    ],
+    "want_currency_codes": [
+      "BRL",
+      "BRL"
+    ]
+  },
+  {
+    "id": "IND-070",
+    "category": "multi",
+    "input": "Minimum bid £250.00 GBP, Buy It Now £420.00 GBP",
+    "want_amounts": [
+      "250.00",
+      "420.00"
+    ],
+    "want_currency_codes": [
+      "GBP",
+      "GBP"
+    ]
+  },
+  {
+    "id": "IND-071",
+    "category": "ambiguous",
+    "input": "$1,234",
+    "want_interpretations": [
+      "1234",
+      "1.234"
+    ]
+  },
+  {
+    "id": "IND-072",
+    "category": "ambiguous",
+    "input": "€1.234",
+    "want_interpretations": [
+      "1234",
+      "1.234"
+    ]
+  },
+  {
+    "id": "IND-073",
+    "category": "ambiguous",
+    "input": "Price: $140.600",
+    "want_interpretations": [
+      "140600",
+      "140.600"
+    ]
+  },
+  {
+    "id": "IND-074",
+    "category": "ambiguous",
+    "input": "¥12,500",
+    "want_interpretations": [
+      "12500",
+      "12.500"
+    ]
+  },
+  {
+    "id": "IND-075",
+    "category": "ambiguous",
+    "input": "CHF 5,000",
+    "want_interpretations": [
+      "5000",
+      "5.000"
+    ]
+  },
+  {
+    "id": "IND-076",
+    "category": "ambiguous",
+    "input": "USD 999.999",
+    "want_interpretations": [
+      "999999",
+      "999.999"
+    ]
+  },
+  {
+    "id": "IND-077",
+    "category": "ambiguous",
+    "input": "-€2,500",
+    "want_interpretations": [
+      "-2500",
+      "-2.500"
+    ]
+  },
+  {
+    "id": "IND-078",
+    "category": "ambiguous",
+    "input": "1,000",
+    "want_interpretations": [
+      "1000",
+      "1.000"
+    ]
+  },
+  {
+    "id": "IND-079",
+    "category": "ambiguous",
+    "input": "3.250",
+    "want_interpretations": [
+      "3250",
+      "3.250"
+    ]
+  },
+  {
+    "id": "IND-080",
+    "category": "ambiguous",
+    "input": "BHD 12.750",
+    "want_interpretations": [
+      "12750",
+      "12.750"
+    ]
+  },
+  {
+    "id": "IND-081",
+    "category": "ambiguous",
+    "input": "$49.99",
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "IND-082",
+    "category": "ambiguous",
+    "input": "£19.50",
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "IND-083",
+    "category": "ambiguous",
+    "input": "¥850",
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "IND-084",
+    "category": "ambiguous",
+    "input": "249,00 kr",
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "IND-085",
+    "category": "ambiguous",
+    "input": "Rs. 1,499.00",
+    "want_currency_ambiguous": true
+  },
+  {
+    "id": "IND-086",
+    "category": "malformed",
+    "input": "$1,,234"
+  },
+  {
+    "id": "IND-087",
+    "category": "malformed",
+    "input": "$1..234"
+  },
+  {
+    "id": "IND-088",
+    "category": "malformed",
+    "input": "$12..50"
+  },
+  {
+    "id": "IND-089",
+    "category": "malformed",
+    "input": "$1,234,,567"
+  },
+  {
+    "id": "IND-090",
+    "category": "malformed",
+    "input": "$1.2.3"
+  },
+  {
+    "id": "IND-091",
+    "category": "malformed",
+    "input": "€1,,99"
+  },
+  {
+    "id": "IND-092",
+    "category": "malformed",
+    "input": "$1٢3"
+  },
+  {
+    "id": "IND-093",
+    "category": "malformed",
+    "input": "€1,234,56"
+  },
+  {
+    "id": "IND-094",
+    "category": "malformed",
+    "input": "$1.2,3.4"
+  },
+  {
+    "id": "IND-095",
+    "category": "malformed",
+    "input": "$1,,234 and $50.00"
+  },
+  {
+    "id": "IND-096",
+    "category": "conflict",
+    "input": "$100 EUR"
+  },
+  {
+    "id": "IND-097",
+    "category": "conflict",
+    "input": "EUR $100"
+  },
+  {
+    "id": "IND-098",
+    "category": "conflict",
+    "input": "€100 USD"
+  },
+  {
+    "id": "IND-099",
+    "category": "conflict",
+    "input": "USD 100 CAD"
+  },
+  {
+    "id": "IND-100",
+    "category": "conflict",
+    "input": "GBP €45.00"
+  },
+  {
+    "id": "IND-101",
+    "category": "conflict",
+    "input": "£50.00 EUR"
+  },
+  {
+    "id": "IND-102",
+    "category": "conflict",
+    "input": "₹250.00 USD"
+  },
+  {
+    "id": "IND-103",
+    "category": "conflict",
+    "input": "€100",
+    "currency_hint": "USD"
+  },
+  {
+    "id": "IND-104",
+    "category": "conflict",
+    "input": "$100",
+    "currency_hint": "EUR"
+  },
+  {
+    "id": "IND-105",
+    "category": "conflict",
+    "input": "1,235€99",
+    "currency_hint": "GBP"
+  },
+  {
+    "id": "IND-106",
+    "category": "negative",
+    "input": "Released on 2026-12-06 at 23:12:17+05:30"
+  },
+  {
+    "id": "IND-107",
+    "category": "negative",
+    "input": "Kubernetes v1.31.4 deployed on 10.244.0.18"
+  },
+  {
+    "id": "IND-108",
+    "category": "negative",
+    "input": "Black Friday: up to 70% OFF sitewide!"
+  },
+  {
+    "id": "IND-109",
+    "category": "negative",
+    "input": "Helpline: +91 98765 43210 or +1-800-555-0199"
+  },
+  {
+    "id": "IND-110",
+    "category": "negative",
+    "input": "Dimensions: 120 cm x 80 cm x 45 cm, weight 14,500 g"
+  },
+  {
+    "id": "IND-111",
+    "category": "negative",
+    "input": "Order URL: https://api.example.com/v2/items/98412?price=$199.99"
+  },
+  {
+    "id": "IND-112",
+    "category": "negative",
+    "input": "Part SKU-88410293 / Serial SN99482716"
+  },
+  {
+    "id": "IND-113",
+    "category": "negative",
+    "input": "Planck constant 6.626e-34 J*s and Avogadro 6.022e23"
+  },
+  {
+    "id": "IND-114",
+    "category": "negative",
+    "input": "CALL 911 or TRY 30 days free — ALL 50 states covered"
+  },
+  {
+    "id": "IND-115",
+    "category": "negative",
+    "input": "There are 163 products in 12 categories."
+  },
+  {
+    "id": "IND-116",
+    "category": "negative",
+    "input": "GPS location 13.0827, 80.2707 (Chennai, India)"
+  },
+  {
+    "id": "IND-117",
+    "category": "negative",
+    "input": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15"
+  },
+  {
+    "id": "IND-118",
+    "category": "negative",
+    "input": "Free! No credit card required."
+  },
+  {
+    "id": "IND-119",
+    "category": "negative",
+    "input": "RAM 32 GB, NVMe 2 TB, display 3840x2160 at 144 Hz"
+  },
+  {
+    "id": "IND-120",
+    "category": "negative",
+    "input": "Postal code 600001 — Building 4B, Floor 12"
+  }
+]
